@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#170d16">
+<title>برای لنا | چند حرف از دلم</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap');
+:root{--bg:#170d16;--rose:#e7a6b6;--cream:#f7e9e4;--muted:#c9afb8;--gold:#d8b98b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#422337 0%,#21121f 45%,#120b13 100%);color:var(--cream);font-family:'Vazirmatn',Tahoma,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:45px 45px;z-index:0}
+main{position:relative;z-index:1}.screen{min-height:100svh;padding:76px 22px;display:flex;align-items:center;justify-content:center;text-align:center}.inner{width:min(760px,100%);margin:auto}.eyebrow{color:var(--rose);letter-spacing:2px;font-size:.82rem}.hero h1{font-size:clamp(2.2rem,8vw,5rem);line-height:1.45;margin:20px 0;color:#fff0ed;font-weight:500}.hero p,.sub{color:var(--muted);font-weight:300;line-height:2.2}.glow{color:var(--rose);text-shadow:0 0 25px #e7a6b677}.btn{border:1px solid #d99bad88;background:linear-gradient(135deg,#9b536d,#63364e);color:white;padding:13px 26px;border-radius:999px;font:inherit;cursor:pointer;margin:12px 5px;box-shadow:0 8px 30px #0004;transition:.25s}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 35px #d98da544}.ghost{background:transparent;border-color:#ffffff55}.heart{font-size:2.2rem;color:#e8a4b7;animation:pulse 1.8s infinite}@keyframes pulse{50%{transform:scale(1.18);text-shadow:0 0 24px #e7a6b6}}.scroll{margin-top:42px;color:#bfa5b0;font-size:.8rem}.section-title{font-size:clamp(1.7rem,5vw,2.7rem);font-weight:500;margin:10px 0 18px}.memory{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:34px auto;text-align:right}.photo{background:#f4e8df;padding:10px 10px 17px;border-radius:5px;box-shadow:0 16px 45px #0007;transform:rotate(var(--tilt));transition:.35s}.photo:hover{transform:rotate(0) translateY(-5px)}.photo img{width:100%;height:260px;object-fit:cover;display:block;filter:saturate(.88)}.photo figcaption{color:#513847;text-align:center;padding-top:12px;font-size:.9rem}.wide{grid-column:1/-1}.wide img{height:360px}.story{max-width:640px;margin:25px auto;color:#e8d5dc;font-size:1.06rem;line-height:2.6;font-weight:300}.letter{background:linear-gradient(145deg,#f6e8df,#ead4d0);color:#4b3040;padding:clamp(25px,6vw,55px);border-radius:8px;box-shadow:0 20px 70px #0008;text-align:right;position:relative}.letter:before{content:"";position:absolute;inset:12px;border:1px solid #bd8c9b66;pointer-events:none}.letter h3{text-align:center;color:#8b4c66;font-size:1.5rem;font-weight:500}.letter p{line-height:2.5;font-size:1rem;white-space:pre-line}.signature{text-align:left;color:#8b4c66;margin-top:30px}.question{font-size:clamp(1.5rem,5vw,2.7rem);line-height:1.8}.final-note{color:var(--muted);line-height:2.4;max-width:570px;margin:20px auto}.musicbar{position:fixed;z-index:5;bottom:15px;left:15px;display:flex;gap:8px;align-items:center;background:#241622dd;border:1px solid #ffffff22;padding:8px 12px;border-radius:30px;backdrop-filter:blur(12px);font-size:.8rem}.musicbar button{background:none;border:0;color:#f6dce5;font-size:1.15rem;cursor:pointer}.reveal{opacity:0;transform:translateY(25px);transition:opacity .9s,transform .9s}.reveal.show{opacity:1;transform:none}.floating{position:fixed;z-index:0;color:#e6a3b455;pointer-events:none;animation:floatUp linear forwards}@keyframes floatUp{from{transform:translateY(0) rotate(0);opacity:0}15%{opacity:.7}to{transform:translateY(-110vh) rotate(35deg);opacity:0}}footer{padding:30px;text-align:center;color:#9c8290;font-size:.75rem}
+@media(max-width:600px){.memory{grid-template-columns:1fr;gap:20px}.photo img{height:310px}.wide img{height:310px}.screen{padding:65px 18px}.musicbar{bottom:9px;left:9px}}
+</style>
+</head>
+<body>
+<main>
+<section class="screen hero">
+ <div class="inner">
+  <div class="heart">♥</div>
+  <div class="eyebrow">چند حرف که مدت‌ها توی دلم مونده</div>
+  <h1>لنا،<br><span class="glow">این چند دقیقه برای توئه...</span></h1>
+  <p>نه برای اینکه چیزی رو یادت بیارم که خودت نمی‌خوای،<br>فقط برای اینکه حرف‌هایی رو که توی دلم مونده، آروم بهت بگم.</p>
+  <button class="btn" onclick="document.querySelector('#memories').scrollIntoView({behavior:'smooth'})">بیا با هم یه خاطره رو مرور کنیم</button>
+  <div class="scroll">آروم اسکرول کن ↓</div>
+ </div>
+</section>
+
+<section class="screen" id="memories">
+ <div class="inner">
+  <div class="eyebrow reveal">تهران، و روزهایی که هنوز یادم مونده</div>
+  <h2 class="section-title reveal">بعضی لحظه‌ها ساده‌ان، ولی فراموش نمی‌شن.</h2>
+  <p class="story reveal">یادته اون روزی که اومدی تهران؟ دو روزی که کنار هم گذروندیم، برای من پر از لحظه‌هایی شد که هنوز با یادآوریشون دلم گرم می‌شه...</p>
+  <div class="memory">
+   <figure class="photo reveal" style="--tilt:-2deg"><img src="hands-1.jpg" alt="دست‌های درهم گره‌خورده"><figcaption>دست‌هایی که کنار هم بودن...</figcaption></figure>
+   <figure class="photo reveal" style="--tilt:2deg"><img src="hands-2.jpg" alt="دست در دست هم"><figcaption>و راه رفتنی که دلم نمی‌خواست تموم بشه.</figcaption></figure>
+   <figure class="photo wide reveal" style="--tilt:0deg"><img src="tehran-1.jpg" alt="عکس دونفره در تهران"><figcaption>یه روز آفتابی، کنار تو.</figcaption></figure>
+   <figure class="photo reveal" style="--tilt:2deg"><img src="cafe-2.jpg" alt="خاطره‌ای دونفره در کافه"><figcaption>اون لحظه‌های کوچیک و دوست‌داشتنی.</figcaption></figure>
+   <figure class="photo reveal" style="--tilt:-2deg"><img src="cafe-3.jpg" alt="عکس دونفره"><figcaption>و عکس‌هایی که برامون موندن.</figcaption></figure>
+  </div>
+  <p class="story reveal">قدم زدن توی انقلاب، هوای پاییزی، رفتن به کافه و خوردن هات‌چاکلت... شاید برای بقیه فقط یه روز معمولی باشه، اما برای من یکی از قشنگ‌ترین خاطره‌هاییه که از با هم بودنمون دارم.</p>
+  <button class="btn" onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">حالا می‌خوام یه چیزی بهت بگم</button>
+ </div>
+</section>
+
+<section class="screen" id="letter">
+ <div class="inner">
+  <div class="eyebrow reveal">از طرف من، برای تو</div>
+  <h2 class="section-title reveal">یه نامه‌ی کوچیک...</h2>
+  <article class="letter reveal">
+   <h3>لنا جان،</h3>
+   <p>نمی‌دونم وقتی این نوشته رو می‌خونی چه حسی داری یا این روزها توی ذهنت چه می‌گذره. فقط دلم خواست برای چند دقیقه، بدون عجله و بدون هیچ انتظاری، حرف دلم رو باهات قسمت کنم.
+
+گاهی وسط شلوغی روز، یاد همون قدم زدن‌هامون توی انقلاب می‌افتم؛ یاد هوای پاییزی، کافه، هات‌چاکلت و عکس‌هایی که کنار هم گرفتیم. چیزهای خیلی ساده‌ای بودن، اما برای من ارزش زیادی دارن. شاید قشنگی بعضی خاطره‌ها دقیقاً به همین سادگی‌شونه.
+
+می‌دونم رابطه‌مون روزهای آسونی رو نگذرانده و شاید حرف‌ها یا اتفاق‌هایی بوده که ناراحتمون کرده. نمی‌خوام وانمود کنم همه‌چیز بی‌نقص بوده یا فقط خاطره‌های خوب رو ببینم. اگر جایی اشتباه کردم، دوست دارم مسئولیتش رو بپذیرم و بهتر بفهمم چه چیزی رو باید تغییر بدم.
+
+من هنوز به چیزی که بینمون بود اهمیت می‌دم. دلم می‌خواد اگر تو هم چنین حسی داری، یک فرصت دیگه به شناختن هم و ساختن چیزی سالم‌تر بدیم؛ آروم، با گفت‌وگو، احترام و بدون عجله.
+
+اما مهم‌تر از خواسته‌ی من، احساس و تصمیم توئه. لازم نیست همین حالا جوابی داشته باشی. اگر هم نظرت چیز دیگه‌ای باشه، بهش احترام می‌ذارم.
+
+فقط می‌خواستم بدونی اون روزهای قشنگ برای من واقعی بودن و هنوز با مهربونی یادشون می‌کنم.</p>
+   <div class="signature">با تمام صداقتم،<br>آرسام</div>
+  </article>
+ </div>
+</section>
+
+<section class="screen">
+ <div class="inner">
+  <div class="heart reveal">♥</div>
+  <div class="eyebrow reveal">و در آخر...</div>
+  <h2 class="question reveal">فکر می‌کنی می‌تونیم<br><span class="glow">یه بار دیگه، آروم از نو شروع کنیم؟</span></h2>
+  <p class="final-note reveal">نه برای برگشتن به گذشته؛ برای اینکه اگر هر دومون خواستیم، فرصت ساختن روزهای بهتر رو داشته باشیم. لازم نیست الان جواب بدی. هر تصمیمی بگیری، حق توئه.</p>
+  <a class="btn reveal" href="mailto:" onclick="this.href='mailto:?subject='+encodeURIComponent('حرفی برای گفتن')">می‌خوام باهات حرف بزنم</a>
+  <p class="sub reveal">ممنون که تا اینجا خوندی.</p>
+ </div>
+</section>
+</main>
+<div class="musicbar"><button id="musicToggle" aria-label="پخش یا توقف موسیقی">▶</button><span id="musicLabel">موسیقی این خاطره</span></div>
+<audio id="bgMusic" loop preload="none"><source src="music.mp3" type="audio/mpeg"></audio>
+<footer>ساخته‌شده با صداقت، برای لنا ♥</footer>
+<script>
+const audio=document.getElementById('bgMusic'), toggle=document.getElementById('musicToggle'), label=document.getElementById('musicLabel');
+let playing=false;
+toggle.addEventListener('click',async()=>{if(!playing){try{await audio.play();playing=true;toggle.textContent='Ⅱ';label.textContent='در حال پخش';}catch(e){label.textContent='فایل music.mp3 را اضافه کن';}}else{audio.pause();playing=false;toggle.textContent='▶';label.textContent='موسیقی این خاطره';}});
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+function heart(){const h=document.createElement('span');h.className='floating';h.textContent=Math.random()>.5?'♥':'✦';h.style.left=Math.random()*100+'vw';h.style.bottom='-25px';h.style.fontSize=(12+Math.random()*18)+'px';h.style.animationDuration=(9+Math.random()*8)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),18000)}
+setInterval(heart,1800);
+</script>
+</body>
+</html>
